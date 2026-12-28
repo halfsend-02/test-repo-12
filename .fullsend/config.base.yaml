@@ -1,0 +1,9 @@
+connections:
+    bt-openbao:
+        kind: vault
+        vault_address: https://bt-openbao-7763705e.test-fullsend.org
+secrets:
+    JIRA_TOKEN:
+        connection: bt-openbao
+        vault_secrets:
+            - secret/data/fullsend-bt/s-5c84425c70ab0088/trusted-jira_token
